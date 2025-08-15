@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+html, body {
+    height: 100%;
+}
+
+/* Background */
+.parallax-bg {
+    position: fixed;
+    top: 0; left: 0;
+    width: 110%;
+    height: 110%;
+background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    background-size: 400% 400%;
+    animation: gradientShift 10s ease infinite;
+    z-index: -1;
+}
+
+/* Profile */
+.profile-pic {
+    width: 160px;
+    height: 160px;
+    background: url('b209e34d3d2f4b02cf5bf3ab5f46f531.jpg') no-repeat center/cover;
+    border-radius: 50%;
+    box-shadow: 0 0 40px rgba(255,255,255,0.4);
+    animation: bubble 4s infinite ease-in-out;
+}
+
+/* Info Box */
+.info-box {
+    padding: 1rem;
+    background: rgba(255,255,255,0.08);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    transition: transform 0.3s, background 0.3s;
+}
+.info-box:hover {
+    transform: translateY(-5px);
+    background: rgba(255,255,255,0.15);
+}
+ul { list-style: none; padding: 0; }
+li { margin: 0.3rem 0; }
+
+/* Colors */
+.expectations h2 { color: #6ee7ff; }
+.subject-expectations h2 { color: #ffb347; }
+.future-php h2 { color: #a3ff6f; }
+
+/* Animations */
+@keyframes bubble {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+@keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
